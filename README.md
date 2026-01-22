@@ -1,70 +1,77 @@
-# Getting Started with Create React App
+# 评论系统 (Comment System)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+一个基于 React 的现代化评论系统，支持点赞、踩赞、发布、删除等完整功能，数据持久化存储。
 
-## Available Scripts
+## 📸 项目预览
 
-In the project directory, you can run:
+![项目预览图](![alt text](image.png))
 
-### `npm start`
+## ✨ 功能特性
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- 📝 **发布评论** - 用户可以发布新的评论
+- 👍 **点赞功能** - 支持对评论进行点赞
+- 👎 **踩赞功能** - 支持对评论进行踩赞
+- 🗑️ **删除评论** - 评论作者可以删除自己的评论
+- 📊 **排序功能** - 支持按最热和最新排序
+- 💾 **数据持久化** - 评论数据自动保存到本地存储
+- 🎨 **响应式设计** - 适配不同屏幕尺寸
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🛠️ 技术栈
 
-### `npm test`
+- **React** - 前端框架
+- **useState** - 状态管理
+- **useEffect** - 副作用处理
+- **localStorage** - 数据持久化
+- **ClassNames** - 动态类名管理
+- **Lodash** - 工具函数库
+- **CSS** - 样式设计
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 🚀 快速开始
 
-### `npm run build`
+### 前置要求
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- Node.js (v14 或更高版本)
+- npm 或 yarn
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### 安装依赖
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```bash
+npm install
+```
 
-### `npm run eject`
+或
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```bash
+yarn install
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### 运行项目
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+```bash
+npm start
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+或
 
-## Learn More
+```bash
+yarn start
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### 构建项目
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```bash
+npm run build
+```
 
-### Code Splitting
+或
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+```bash
+yarn build
+```
 
-### Analyzing the Bundle Size
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## 📝 
 
-### Making a Progressive Web App
+本项目是观看黑马程序员React视频，个人仿照其逻辑思路独立完成
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
 
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
