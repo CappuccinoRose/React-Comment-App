@@ -4,7 +4,7 @@
 
 ## 📸 项目预览
 
-![项目预览图](![alt text](image.png))
+[项目预览图](![alt text](image.png))
 
 ## ✨ 功能特性
 
